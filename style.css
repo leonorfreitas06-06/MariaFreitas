@@ -1,0 +1,476 @@
+/*RESET*/
+body, h1, h2, h3, figure{margin: 0;}
+a{color: inherit;}
+.container{
+    font-family: "Poppins", sans-serif; 
+}
+
+
+.top-site{
+    background: url("../images/imagem_fundo\ inicial.png") center/cover no-repeat;
+}
+
+.logo-menu{
+    display: flex;
+    text-align: center;
+    padding: 30px 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items:center;
+}
+
+.logo img{
+    width: 150px;
+    height: auto;
+}
+
+.menu a{
+    font-size: 1.2rem;
+    margin-left: 30px;
+    padding: 30px 0;
+    text-decoration: underline;
+}
+
+.imagem-principal figure{
+    width: 85%;
+}
+
+.imagem-principal img{
+    width: 100%;
+    padding: 20px 40px 20px 30px;
+  
+}
+
+.conteudo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 30px;
+}
+
+/* Texto à esquerda */
+.texto-header {
+  width: 45%;
+  color: #333;
+  margin-left: 50px;
+}
+
+.texto-header h1 {
+  font-size: 2.2rem;
+  line-height: 1.3;
+  margin-bottom: 20px;
+  font-weight: 550;
+}
+
+.texto-header .btn {
+  display: inline-block;
+  background: #005b96;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.texto-header .btn:hover {
+  background: #95ccf5;
+}
+
+
+/*SOBRE*/
+.sobre{
+    background-color: #ffdcbe;
+    position: relative;
+    padding: 100px 60px;
+    text-align:left;
+    font-family: "Poppins", sans-serif;
+    
+}
+
+.texto{
+    position: absolute;
+    right: 10%;
+    width: 40%;
+    font-size: 1.15rem;
+    font-family: "Poppins", sans-serif;
+    padding-top: 40px;
+}
+
+.sobre figure img{
+    align-items: center;
+    padding:  0px 50px;
+    width: 1300px;
+}
+
+
+
+
+
+/*TESTEMUNHOS*/
+.testemunhos {
+  background-color: #f6f8fb;        
+  padding: 100px 20px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.testemunhos h2 {
+  color: #005b96;                    
+  font-size: 1.8rem;
+  margin-bottom: 50px;
+}
+
+.testemunhos .caixa {
+  background-color: #ffffff;
+  border: 4px solid #dcc2a1;
+  width: 700px;
+  margin: 0 auto;
+  display: flex;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: left;                
+}
+
+.testemunhos figure {
+  display: flex;
+  justify-content: center;
+}
+
+.testemunhos figure img {
+  width: 220px;
+  height: auto;
+}
+
+.testemunhos blockquote {
+  font-style: italic;
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 10px;
+  line-height: 1.6;
+  margin-left: -80px;
+  margin-right: 200px;
+}
+
+.testemunhos .author {
+  font-weight: 600;
+  color: #555;
+  font-size: 1rem;
+  text-align: right;
+  padding-right: 50px;
+  margin-right: 230px;
+}
+
+
+
+
+
+
+
+/*FORMULÁRIO*/
+.pede-o-teu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 80px 60px;
+  background: url("../images/rapaz\ formulario.png") center/cover no-repeat; 
+  position: relative;
+}
+
+.pede-o-teu h2{
+    color:#005b96 ;
+    background-color:#95ccf5;
+    width: 50%;
+    padding: 12px 14px;
+    border-radius: 6px;
+    font-size: 2rem;
+    text-align: center;
+}
+.pede-o-teu form {
+ 
+  padding: 40px 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 400px;
+}
+
+.pede-o-teu .input-element,
+.pede-o-teu .message {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.pede-o-teu .message {
+  resize: none;
+  height: 100px;
+}
+
+.pede-o-teu .btn {
+  background-color: #005b96;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-weight: 600;
+}
+
+.check{
+  display: flex;
+  color: #ffffff;
+  font-size: 1.1rem;
+}
+
+
+
+
+
+/*AJUDA*/
+
+.ajuda {
+  background-color: #b1d9f7;
+  padding: 100px 20px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.ajuda h2 {
+  color: #005b96;
+  font-size: 1.8rem;
+  margin-bottom: 80px;
+}
+
+/* CAIXAS */
+.ajuda-caixas {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* CADA CAIXA */
+.ajuda-item {
+  background-color: #95ccf5;
+  border: 2px solid #95ccf5;      
+  border-radius: 15px;
+  width: 300px;
+  height: 100px;
+  padding: 25px 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* TEXTO DENTRO DAS CAIXAS */
+.ajuda-item a {
+  color: #005b96;
+  font-size: 1.2rem;
+  text-align:center;
+}
+
+.ajuda-item h3 {
+  color: #005b96;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.ajuda-item p {
+  color: #333;
+  font-size: 1.1rem;
+}
+
+
+/*FOOTER*/
+footer {
+  background-color: #dcc2a1;                             
+  font-family: "Poppins", sans-serif;
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+footer .social {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+footer .social img {
+  width: 35px;
+  height: 35px;
+}
+
+footer .logo img {
+  width: 110px;
+  height: auto;
+}
+
+footer p {
+  width: 100%;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #444;
+  margin-top: 0px;
+}
+
+
+/*MODO RESPONSVE*/
+@media (max-width: 768px) {
+
+  /* HEADER*/
+  .logo-menu {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .menu a {
+    margin: 0;
+    font-size: 1.1rem;
+  }
+
+  .conteudo-header {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .texto-header {
+    width: 100%;
+    margin: 0;
+  }
+
+  .texto-header h1 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+
+  .imagem-principal {
+    width: 100%;
+  }
+
+  .imagem-principal img {
+    padding: 10px;
+    width: 90%;
+  }
+
+  /* SOBRE */
+  .sobre {
+    padding: 60px 20px;
+    text-align: center;
+  }
+
+  .texto {
+    position: static;
+    width: 100%;
+    font-size: 1rem;
+    padding-top: 20px;
+  }
+
+  .sobre figure img {
+    width: 100%;
+    padding: 10px;
+  }
+
+  /*TESTEMUNHOS  */
+  .testemunhos .caixa {
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    padding: 25px;
+  }
+
+  .testemunhos figure img {
+    width: 180px;
+    margin-bottom: 20px;
+  }
+
+  .testemunhos blockquote {
+    margin: 0;
+    text-align: center;
+  }
+
+  .testemunhos .author {
+    margin: 10px 0 0 0;
+    padding: 0;
+    text-align: center;
+  }
+
+  /* FORMULÁRIO */
+  .pede-o-teu {
+    flex-direction: column;
+    padding: 60px 20px;
+    background-size: cover;
+  }
+
+  .pede-o-teu h2 {
+    width: 100%;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+  }
+
+  .pede-o-teu form {
+    width: 100%;
+    padding: 25px;
+  }
+
+  .check {
+    font-size: 1rem;
+  }
+
+  /*  AJUDA */
+  .ajuda {
+    padding: 60px 20px;
+  }
+
+  .ajuda h2 {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+  }
+
+  .ajuda-caixas {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .ajuda-item {
+    width: 85%;
+    height: auto;
+    padding: 20px;
+  }
+
+  /*  FOOTER  */
+  footer {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 20px;
+    gap: 15px;
+  }
+
+  footer .social {
+    justify-content: center;
+  }
+
+  footer .logo img {
+    margin: 10px 0;
+  }
+
+  footer p {
+    font-size: 0.9rem;
+  }
+}
